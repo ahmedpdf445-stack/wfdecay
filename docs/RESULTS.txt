@@ -1,0 +1,105 @@
+##############################################################################
+SPY  2006-12-04 -> 2026-12-04  (5032 days)
+##############################################################################
+
+--- SMA crossover grid, rolling 504-day train, 63-day test, 1 bp cost ---
+Candidates: 19   Observations: 4831   Folds: 68
+Naive backtest: best candidate sma_10_100, Sharpe 0.80
+  Deflated Sharpe (prob. true Sharpe > 0 after picking best of 19): 1.00
+Walk-forward: in-sample Sharpe (mean of folds) 1.26 -> out-of-sample 0.55
+  Sharpe retention: 44%   Chosen candidate's median out-of-sample rank: top 26%
+  Parameter switch rate between folds: 39%
+Decay: OOS Sharpe first half 0.69, second half 0.44; trend -0.002/fold (p=0.85)
+PBO (CSCV, 12870 splits): 0.76
+OOS drawdown profile: max -29.7%, longest underwater 1027 days, worst fold -25.7%, profitable folds 60%
+
+--- Momentum grid, rolling 504-day train, 63-day test, 1 bp cost ---
+Candidates: 7   Observations: 4778   Folds: 67
+Naive backtest: best candidate mom_42, Sharpe 0.76
+  Deflated Sharpe (prob. true Sharpe > 0 after picking best of 7): 0.99
+Walk-forward: in-sample Sharpe (mean of folds) 1.21 -> out-of-sample 0.65
+  Sharpe retention: 54%   Chosen candidate's median out-of-sample rank: top 43%
+  Parameter switch rate between folds: 32%
+Decay: OOS Sharpe first half 0.78, second half 0.55; trend +0.000/fold (p=0.98)
+PBO (CSCV, 12870 splits): 0.68
+OOS drawdown profile: max -26.4%, longest underwater 680 days, worst fold -10.3%, profitable folds 70%
+
+--- Retraining cadence, SMA grid ---
+ retrain_every_days  folds  oos_sharpe  oos_max_dd  switch_rate
+                 21    206       0.655      -0.202        0.205
+                 63     68       0.551      -0.297        0.388
+                126     34       0.558      -0.297        0.606
+                252     17       0.573      -0.341        0.750
+
+Buy and hold over the same sample: Sharpe 0.61
+
+##############################################################################
+EEM  2006-12-04 -> 2026-12-04  (5032 days)
+##############################################################################
+
+--- SMA crossover grid, rolling 504-day train, 63-day test, 1 bp cost ---
+Candidates: 19   Observations: 4831   Folds: 68
+Naive backtest: best candidate sma_20_60, Sharpe 0.44
+  Deflated Sharpe (prob. true Sharpe > 0 after picking best of 19): 0.89
+Walk-forward: in-sample Sharpe (mean of folds) 0.73 -> out-of-sample 0.27
+  Sharpe retention: 37%   Chosen candidate's median out-of-sample rank: top 37%
+  Parameter switch rate between folds: 49%
+Decay: OOS Sharpe first half 0.06, second half 0.47; trend +0.019/fold (p=0.06)
+PBO (CSCV, 12870 splits): 0.55
+OOS drawdown profile: max -39.8%, longest underwater 2765 days, worst fold -10.3%, profitable folds 50%
+
+--- Momentum grid, rolling 504-day train, 63-day test, 1 bp cost ---
+Candidates: 7   Observations: 4778   Folds: 67
+Naive backtest: best candidate mom_42, Sharpe 0.31
+  Deflated Sharpe (prob. true Sharpe > 0 after picking best of 7): 0.65
+Walk-forward: in-sample Sharpe (mean of folds) 0.69 -> out-of-sample 0.15
+  Sharpe retention: 22%   Chosen candidate's median out-of-sample rank: top 43%
+  Parameter switch rate between folds: 30%
+Decay: OOS Sharpe first half 0.22, second half 0.07; trend +0.005/fold (p=0.71)
+PBO (CSCV, 12870 splits): 0.65
+OOS drawdown profile: max -38.4%, longest underwater 1551 days, worst fold -22.8%, profitable folds 52%
+
+--- Retraining cadence, SMA grid ---
+ retrain_every_days  folds  oos_sharpe  oos_max_dd  switch_rate
+                 21    206       0.265      -0.374        0.278
+                 63     68       0.270      -0.398        0.493
+                126     34       0.167      -0.533        0.636
+                252     17       0.147      -0.484        0.875
+
+Buy and hold over the same sample: Sharpe 0.30
+
+##############################################################################
+GLD  2006-12-04 -> 2026-12-04  (5032 days)
+##############################################################################
+
+--- SMA crossover grid, rolling 504-day train, 63-day test, 1 bp cost ---
+Candidates: 19   Observations: 4831   Folds: 68
+Naive backtest: best candidate sma_40_200, Sharpe 0.64
+  Deflated Sharpe (prob. true Sharpe > 0 after picking best of 19): 0.98
+Walk-forward: in-sample Sharpe (mean of folds) 0.75 -> out-of-sample 0.52
+  Sharpe retention: 69%   Chosen candidate's median out-of-sample rank: top 21%
+  Parameter switch rate between folds: 51%
+Decay: OOS Sharpe first half 0.36, second half 0.66; trend +0.010/fold (p=0.44)
+PBO (CSCV, 12870 splits): 0.36
+OOS drawdown profile: max -36.2%, longest underwater 2246 days, worst fold -10.1%, profitable folds 53%
+
+--- Momentum grid, rolling 504-day train, 63-day test, 1 bp cost ---
+Candidates: 7   Observations: 4778   Folds: 67
+Naive backtest: best candidate mom_126, Sharpe 0.63
+  Deflated Sharpe (prob. true Sharpe > 0 after picking best of 7): 0.98
+Walk-forward: in-sample Sharpe (mean of folds) 0.77 -> out-of-sample 0.47
+  Sharpe retention: 61%   Chosen candidate's median out-of-sample rank: top 57%
+  Parameter switch rate between folds: 39%
+Decay: OOS Sharpe first half 0.18, second half 0.71; trend +0.024/fold (p=0.04)
+PBO (CSCV, 12870 splits): 0.33
+OOS drawdown profile: max -33.8%, longest underwater 2246 days, worst fold -11.2%, profitable folds 57%
+
+--- Retraining cadence, SMA grid ---
+ retrain_every_days  folds  oos_sharpe  oos_max_dd  switch_rate
+                 21    206       0.505      -0.361        0.302
+                 63     68       0.522      -0.362        0.507
+                126     34       0.603      -0.300        0.727
+                252     17       0.568      -0.291        0.812
+
+Buy and hold over the same sample: Sharpe 0.55
+
